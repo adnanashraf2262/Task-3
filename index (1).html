@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<h1>Image Gallery</h1>
+<p>Click Image to enlarge it..</p>
+</header>
+
+
+<main class="gallery-wrap">
+<div class="gallery" id="gallery">
+<!-- Add your thumbnail images here. Use images/ folder and keep names consistent -->
+<img src="https://i.natgeofe.com/n/8eba070d-14e5-4d07-8bab-9db774029063/93080_16x9.jpg?w=1200" alt="Taj Mahal" class="thumb" data-index="0">
+<img src="https://www.t2india.com/Images/places/DEL/Attractions/LTE_1.jpg" alt="Lotus Temple" class="thumb" data-index="1">
+<img src="https://assets.entrepreneur.com/content/3x2/2000/20161004111455-Japan.jpeg?format=pjeg&auto=webp&crop=4:3" alt="Rising Sun" class="thumb" data-index="2">
+<img src="https://cdn.mos.cms.futurecdn.net/YMa7Wx2FyjQFUjEeqa72Rm-1200-80.jpg" alt="Pyramid" class="thumb" data-index="3">
+<img src="https://media.licdn.com/dms/image/v2/C4D0BAQFVBPbc6-yxoA/company-logo_200_200/company-logo_200_200/0/1677167041761?e=2147483647&v=beta&t=xBxH4zLgiEO1RCPbZemcdWDMIZFXROtM2c11jjdQHus" alt="Code Alpha" class="thumb" data-index="4">
+<img src="https://www.rd.com/wp-content/uploads/2023/11/Happy-Playlist-Spotify-Art-RDD22_Happy-Spin_KS_12_14b-FT.jpg?fit=700,700" alt="Be Happy" class="thumb" data-index="5">
+</div>
+</main>
+
+
+<!-- Lightbox overlay -->
+<div id="lightbox" class="lightbox hidden" aria-hidden="true">
+<button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+<button class="lb-prev" id="lbPrev" aria-label="Previous">◀</button>
+<div class="lb-content">
+<img id="lbImage" src="" alt="">
+<p id="lbCaption" class="caption"></p>
+</div>
+<button class="lb-next" id="lbNext" aria-label="Next">▶</button>
+</div>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
